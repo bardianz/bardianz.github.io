@@ -1,31 +1,33 @@
 (function () {
   'use strict';
 
-  const DEVICON = 'https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/';
-  const SIMPLE_ICONS = 'https://cdn.simpleicons.org/';
+  /* Icons are bundled locally under /images/tech/ so the page never depends on
+     external CDNs (jsDelivr / Simple Icons) that are unreliable on Iranian ISPs.
+     Sources: Devicon v2.16.0 (MIT) and Simple Icons (CC0). */
+  const ICON_BASE = new URL('../images/tech/', document.currentScript.src).href;
   const TECH = {
-    python:     { label: 'Python', src: DEVICON + 'python/python-original.svg' },
-    numpy:      { label: 'NumPy', src: DEVICON + 'numpy/numpy-original.svg' },
-    pandas:     { label: 'Pandas', src: DEVICON + 'pandas/pandas-original.svg' },
-    django:     { label: 'Django', src: DEVICON + 'django/django-plain.svg' },
-    flutter:    { label: 'Flutter', src: DEVICON + 'flutter/flutter-original.svg' },
-    kotlin:     { label: 'Kotlin', src: DEVICON + 'kotlin/kotlin-original.svg' },
-    dart:       { label: 'Dart', src: DEVICON + 'dart/dart-original.svg' },
-    bootstrap:  { label: 'Bootstrap', src: DEVICON + 'bootstrap/bootstrap-original.svg' },
-    qt:         { label: 'Qt / PyQt', src: DEVICON + 'qt/qt-original.svg' },
-    postgresql: { label: 'PostgreSQL', src: DEVICON + 'postgresql/postgresql-original.svg' },
-    mysql:      { label: 'MySQL', src: DEVICON + 'mysql/mysql-original.svg' },
-    mongodb:    { label: 'MongoDB', src: DEVICON + 'mongodb/mongodb-original.svg' },
-    redis:      { label: 'Redis', src: DEVICON + 'redis/redis-original.svg' },
-    docker:     { label: 'Docker', src: DEVICON + 'docker/docker-original.svg' },
-    linux:      { label: 'Linux', src: DEVICON + 'linux/linux-original.svg' },
-    git:        { label: 'Git', src: DEVICON + 'git/git-original.svg' },
-    selenium:   { label: 'Selenium', src: DEVICON + 'selenium/selenium-original.svg' },
-    csharp:     { label: 'C#', src: DEVICON + 'csharp/csharp-original.svg' },
-    dotnet:     { label: '.NET', src: DEVICON + 'dot-net/dot-net-original.svg' },
-    sqlserver:  { label: 'SQL Server', src: DEVICON + 'microsoftsqlserver/microsoftsqlserver-plain.svg' },
-    ml:         { label: 'Machine Learning', src: DEVICON + 'scikitlearn/scikitlearn-original.svg' },
-    celery:     { label: 'Celery', src: SIMPLE_ICONS + 'celery/37814A', text: 'Ce' },
+    python:     { label: 'Python', src: ICON_BASE + 'python.svg' },
+    numpy:      { label: 'NumPy', src: ICON_BASE + 'numpy.svg' },
+    pandas:     { label: 'Pandas', src: ICON_BASE + 'pandas.svg' },
+    django:     { label: 'Django', src: ICON_BASE + 'django.svg' },
+    flutter:    { label: 'Flutter', src: ICON_BASE + 'flutter.svg' },
+    kotlin:     { label: 'Kotlin', src: ICON_BASE + 'kotlin.svg' },
+    dart:       { label: 'Dart', src: ICON_BASE + 'dart.svg' },
+    bootstrap:  { label: 'Bootstrap', src: ICON_BASE + 'bootstrap.svg' },
+    qt:         { label: 'Qt / PyQt', src: ICON_BASE + 'qt.svg' },
+    postgresql: { label: 'PostgreSQL', src: ICON_BASE + 'postgresql.svg' },
+    mysql:      { label: 'MySQL', src: ICON_BASE + 'mysql.svg' },
+    mongodb:    { label: 'MongoDB', src: ICON_BASE + 'mongodb.svg' },
+    redis:      { label: 'Redis', src: ICON_BASE + 'redis.svg' },
+    docker:     { label: 'Docker', src: ICON_BASE + 'docker.svg' },
+    linux:      { label: 'Linux', src: ICON_BASE + 'linux.svg' },
+    git:        { label: 'Git', src: ICON_BASE + 'git.svg' },
+    selenium:   { label: 'Selenium', src: ICON_BASE + 'selenium.svg' },
+    csharp:     { label: 'C#', src: ICON_BASE + 'csharp.svg' },
+    dotnet:     { label: '.NET', src: ICON_BASE + 'dotnet.svg' },
+    sqlserver:  { label: 'SQL Server', src: ICON_BASE + 'sqlserver.svg' },
+    ml:         { label: 'Machine Learning', src: ICON_BASE + 'scikitlearn.svg' },
+    celery:     { label: 'Celery', src: ICON_BASE + 'celery.svg', text: 'Ce' },
     channels:   { label: 'Django Channels', text: 'CH' },
     websocket:  { label: 'WebSocket', text: 'WS' },
     drf:        { label: 'Django REST Framework', text: 'DRF' },

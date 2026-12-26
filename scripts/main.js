@@ -53,7 +53,7 @@
   const nav = document.getElementById('siteNav');
   nav.addEventListener('click', (e) => {
     if (e.target.closest('a[href^="#"]:not(.dropdown-toggle), .dropdown-item')) {
-      bootstrap.Collapse.getInstance(nav)?.hide();
+      window.bootstrap?.Collapse?.getInstance(nav)?.hide();
     }
   });
 })();

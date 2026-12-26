@@ -1,0 +1,6 @@
+# Keep repository metadata and Cloudflare config out of the public static assets.
+.git
+.gitignore
+.assetsignore
+wrangler.jsonc
+CNAME

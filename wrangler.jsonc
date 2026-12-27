@@ -1,9 +1,0 @@
-{
-  "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "bardian-ir",
-  "compatibility_date": "2026-12-26",
-  "preview_urls": true,
-  "assets": {
-    "directory": "."
-  }
-}

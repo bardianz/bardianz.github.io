@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://bardian.ir/sitemap.xml
